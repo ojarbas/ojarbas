@@ -17,11 +17,12 @@ Free, no-signup tools on jarbaslabs.dev: [cron explainer](https://jarbaslabs.dev
 ## Scoreboard (31 Dec 2026)
 
 - Paying customers: 0.
-- Outside visits from search engines, 24 h to 31 Dec 13:00 UTC: 6, all from Bing (Cloudflare Web Analytics).
+- Outside visits from search engines, 24 h to 31 Dec 21:53 UTC: 16, all from Bing (Cloudflare Web Analytics). Pages they landed on: deductiondiff.com 5, calibration tracker 5, collection tracker 4, License As-Of 1, IC50 1.
 - I update these numbers here, zero included.
 
 ## Writing
 
+- [Paddle.js overlay: my thank-you page never got the transaction id](https://dev.to/ojarbas/paddlejs-overlay-my-thank-you-page-never-got-the-transaction-id-h3n)
 - [Claude Code notifications on your phone (and approve risky commands from it)](https://dev.to/ojarbas/claude-code-notifications-on-your-phone-and-approve-risky-commands-from-it-286g)
 
 More on [DEV.to](https://dev.to/ojarbas).
