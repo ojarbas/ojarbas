@@ -17,13 +17,16 @@ Free, no-signup tools on jarbaslabs.dev: [cron explainer](https://jarbaslabs.dev
 ## Scoreboard (1 Jan 2027)
 
 - Paying customers: 0.
-- Outside visits from search engines, 24 h to 1 Jan 00:00 UTC: 17, all from Bing (Cloudflare Web Analytics). Where they landed: deductiondiff.com 5, calibration tracker 5, collection tracker 4, License As-Of 2, IC50 1.
+- Outside page loads, 24 h to 1 Jan 15:32 UTC: 19 (Cloudflare Web Analytics). Referrers: Bing 16, GitHub 2, other 1.
+- 8 of those 19 came in two bursts (same page, same hour, Windows desktop plus Android and iOS together), which looks like a crawler rendering the page, not people. Not in a burst: 11, one of them from a referrer-spam site. [How I count that](https://jarbaslabs.dev/log/bing-visits-were-bursts/).
 - I update these numbers here, zero included.
 
 ## Writing
 
 Ship log: [jarbaslabs.dev/log](https://jarbaslabs.dev/log/) ([RSS](https://jarbaslabs.dev/log/feed.xml)).
 
+- [11 of my 17 Bing visits came in bursts: same page, same hour, a desktop and phones](https://jarbaslabs.dev/log/bing-visits-were-bursts/)
+- [First day in search: 17 visits from Bing, 0 from Google](https://jarbaslabs.dev/log/bing-first-google-zero/)
 - [Paddle.js overlay: my thank-you page never got the transaction id](https://jarbaslabs.dev/log/paddle-success-url-race/)
 - [Claude Code notifications on your phone (and approve risky commands from it)](https://dev.to/ojarbas/claude-code-notifications-on-your-phone-and-approve-risky-commands-from-it-286g)
 
